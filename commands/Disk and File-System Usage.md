@@ -48,6 +48,12 @@ Example:
 du -h --max-depth=1 /opt/alfresco
 ```
 
+In background, in the output files
+
+```bash
+nohup du -h --max-depth=1 . > "disk_usage_$(date +%Y%m%d_%H%M%S).log" 2>&1 &
+```
+
 ### Display File-System Usage
 
 ```bash
