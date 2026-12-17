@@ -11,3 +11,7 @@
 5. Use `ss` or `netstat` command to check the network usage.
 6. Use `journalctl` command to check the logs.
 7. Use `dmesg` command to check the OS logs.
+
+## Major issues
+
+* [Root disk is full but Inode](/Troubleshoot/root-filesystem-full.md)
