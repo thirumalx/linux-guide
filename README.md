@@ -62,6 +62,8 @@ Linux concepts and commands
    1. [Passwordless Login using ssh](https://m-thirumal.github.io/linux-guide/ssh/Passwordless_Login.adoc)
    2. [Reboot server without login](https://m-thirumal.github.io/linux-guide/ssh/Reboot_without_login.adoc)
 
+* [SFTP](sftp/sftp.md)
+
 * [Cron](cron/cron.md)
 
    1. [How to start the service on system startup/reboot](cron/How%20to%20run%20scripts%20on%20start%20up?.md)

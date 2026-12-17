@@ -74,6 +74,8 @@
   * [Reboot system from remote](ssh/Reboot_without_login.md)
   * [Increase ssh connection timeout](ssh/Increase%20SSH%20Connection%20Timeout%20in%20server.md)
 
+* [SFTP](sftp/sftp.md)
+
   * Troubleshoot
     * [Troubleshoot](Troubleshoot/Troubleshoot.md)
 
