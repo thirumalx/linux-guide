@@ -36,3 +36,8 @@ Add write and execute permissions for both user and group.
 
 ---
 
+To know all parent directory permission
+
+```bash
+iname /home/ubuntu/text.txt
+```

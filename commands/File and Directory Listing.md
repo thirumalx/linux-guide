@@ -12,6 +12,12 @@ List files and directories in the current directory.
 ls -l
 ```
 
+Count Number of lines in the file
+
+```bsah
+wc -l fileName.txt
+```
+
 Long format — displays permissions, ownership, size, modification time, etc.
 
 ```bash
